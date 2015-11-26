@@ -1,6 +1,6 @@
 # Messages POST
 
-`POST /messages/`
+`POST /messages/{channel}`
 
 ## Request
 
