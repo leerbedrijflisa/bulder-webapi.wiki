@@ -7,7 +7,7 @@
 Field     | Description															| ??? 	   | Allowed values
 ----------|---------------------------------------------------------------------|----------|--------------
 `text` | The contents of the message						| Required | text
-`author`  | The name of the sender	| Required | text
+`author`  | The name of the sender	                                        | Required | text
 
 ### Example
 
