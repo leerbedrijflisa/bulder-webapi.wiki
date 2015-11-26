@@ -4,14 +4,17 @@
 
 ## Request
 
+Field     | Description															| ??? 	   | Allowed values
+----------|---------------------------------------------------------------------|----------|--------------
+`text` | The contents of the message						| Required | text
+`author`  | The name of the sender	| Required | text
+
 ### Example
 
 ```JSON
 {
-  "subject": "Software development",
-  "cohort": "2012",
-  "name": "Designing an application",
-  "crebo": "9998745"
+  "text": "Good morning everyone!",
+  "author": "Tyrone"
 }
 ```
 
