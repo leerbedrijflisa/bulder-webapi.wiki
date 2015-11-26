@@ -20,6 +20,6 @@ Field     | Description															| ??? 	   | Allowed values
 
 ## Availability
 
-### Version
+**Version**
 
 1.0.0 or higher
