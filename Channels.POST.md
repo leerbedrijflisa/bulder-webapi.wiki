@@ -4,8 +4,8 @@
 
 ## Request
 
-|Field|Description|???|Allowed values|
-|----|----|
+Field|Description|???|Allowed values|
+|---|---|---|---|
 |`administrators`|A comma-separated list of user IDs. Each of these users can edit information about the channel.|Required|Text|
 |`authors`|A comma-separated list of user IDs. Each of these users can post messages to the channel.|Required|Text|
 |`name`|The name of the channel.|Required|Text|
