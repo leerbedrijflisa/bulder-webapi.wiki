@@ -23,4 +23,4 @@ Field|Description|???|Allowed values|
 
 **Version**
 
-1.0.0-aplha-1 or higher
+1.0.0-alpha-1 or higher
